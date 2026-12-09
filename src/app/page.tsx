@@ -119,7 +119,7 @@ export default function DashboardPage() {
         <section className="content">
           <div className="page-heading">
             <div>
-              <div className="eyebrow">الثلاثاء، 9 ديسمبر 2026</div>
+              <div className="eyebrow">الأربعاء، 9 ديسمبر 2026</div>
               <h1>نظرة عامة</h1>
               <p className="page-subtitle">تابع معاملاتك التجارية وأدلتها من مكان واحد.</p>
             </div>
